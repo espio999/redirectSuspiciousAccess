@@ -305,8 +305,18 @@
   }
 
   function isSuspiciousFingerprint() {
+    /*
+    "Unknown OS";
+    "Windows";
+    "Mac OS";
+    "Linux";
+    "Android";
+    "iOS";
+    */
     const suspicious_patterns = [
+      "Android,Chrome,960,540,Asia/Tbilisi,en-US",
       "iOS,Safari,390,844,Asia/Tokyo,en-US",
+      "iOS,Chrome,1920,1080,America/New_York,en-US",
       "Linux,Chrome,1280,800,UTC,en-US,en",
       "Linux,Chrome,1536,960,Asia/Hong_Kong,en-US,en",
       "Linux,Chrome,1920,1080,America/Chicago,en-US,en",
@@ -315,22 +325,30 @@
       "Linux,Chrome,1920,1080,America/Mexico_City,en-US,en",
       "Linux,Chrome,1920,1080,America/New_York,en-US,en",
       "Linux,Chrome,1920,1080,America/Phoenix,en-US,en",
-      "Mac,Chrome,1920,1080,America/New_York,en-US,en",
-      "Mac,Chrome,1920,1080,Asia/Seoul,en-US,en",
-      "Mac,Chrome,1920,1080,Asia/Singapore,en-US,en",
-      "Mac,Chrome,1920,1080,Europe/Berlin,en-US,en",
+      "Mac OS,Chrome,1920,1080,America/Los_Angeles,en-US,en",
+      "Mac OS,Chrome,1920,1080,America/New_York,en-US,en",
+      "Mac OS,Chrome,1920,1080,Asia/Seoul,en-US,en",
+      "Mac OS,Chrome,1920,1080,Asia/Singapore,en-US,en",
+      "Mac OS,Chrome,1920,1080,Europe/Berlin,en-US,en",
+      "Mac OS,Chrome,1920,1080,Europe/Paris,en-US,en",
       "Windows,Chrome,1280,720,UTC,en-US,en",
+      "Windows,Chrome,1920,1080,America/Chicago,en-US,en",
+      "Windows,Chrome,1920,1080,America/Los_Angeles,en-US,en",
+      "Windows,Chrome,1920,1080,America/New_York,en-US",
+      "Windows,Chrome,1920,1080,America/New_York,en-US,en",
+      "Windows,Chrome,1920,1080,America/Sao_Paulo,en-US",
       "Windows,Chrome,1920,1080,Asia/Hong_Kong,en-US",
       "Windows,Chrome,1920,1080,Asia/Manila,en-US",
       "Windows,Chrome,1920,1080,Asia/Saigon,en-US",
-      "Windows,Chrome,1920,1080,Europe/Istanbul,en-US",
+      "Windows,Chrome,1920,1080,Asia/Seoul,en-US",
       "Windows,Chrome,1920,1080,Asia/Seoul,en-US,en",
       "Windows,Chrome,1920,1080,Asia/Singapore,en-US",
+      "Windows,Chrome,1920,1080,Asia/Singapore,en-US,en",
       "Windows,Chrome,1920,1080,Asia/Singapore,ja,en-US,en",
-      "Windows,Chrome,1920,1080,America/Chicago,en-US,en",
-      "Windows,Chrome,1920,1080,America/Los_Angeles,en-US,en",
-      "Windows,Chrome,1920,1080,America/New_York,en-US,en",
+      "Windows,Chrome,1920,1080,Europe/Berlin,en-US,en",
+      "Windows,Chrome,1920,1080,Europe/Istanbul,en-US",
       "Windows,Chrome,1920,1080,Europe/London,en-US,en",
+      "Windows,Chrome,1920,1080,Europe/Paris,en-US,en",
       "Windows,Chrome,2560,1600,America/New_York,en-US,en",
     ];
 
